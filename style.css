@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+  font-family: Fredoka, monospace;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: #d71920;
+}
+
+.header-logo img {
+  width: 120px;
+}
+
+.nav-links ul {
+  display: flex;
+  list-style-type: none;
+  gap: 35px;
+}
+
+.nav-links li {
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+a {
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+a:hover {
+  color: #ffcc00;
+  transition: 0.3s;
+}
+
+button {
+  background-color: #ffcc00;
+  color: #d71920;
+  font-size: 18px;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: Fredoka, monospace;
+}
+
+button:hover {
+  background-color: #fff;
+}
+
+.hero-left button {
+    font-size: 18px;
+}
+
+.hero-part {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 8%;
+  background-color: #fff3d6;
+}
+
+.hero-left {
+  width: 50%;
+}
+
+.hero-left h1 {
+  font-size: 80px;
+  color: #d71920;
+  margin-bottom: 15px;
+}
+
+.hero-left h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.hero-right img {
+  width: 600px;
+  max-width: 100%;
+}
+
+.menu-part {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.menu-part h1 {
+  color: #d71920;
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.menu-part p {
+  margin-bottom: 30px;
+}
+
+#des {
+  font-size: 30px;
+}
+
+.menu-section {
+  display: grid;
+  grid: 400px 400px / 4fr 4fr 4fr;
+  gap: 25px;
+  margin-top: 35px;
+  align-items: center;
+}
+
+.menu-card {
+  background-color: #fff3d6;
+  padding: 15px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.menu-section h3 {
+  margin-top: 15px;
+  color: #d71920;
+}
+
+.menu-section p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.menu-section button {
+  margin-bottom: 20px;
+}
+
+.promo-part {
+  padding: 60px 8%;
+  text-align: center;
+  background-color: #fff3d6;
+}
+
+.promo-part h1 {
+  color: #d71920;
+  font-size: 38px;
+}
+
+.promo-part p {
+  margin-top: 10px;
+}
+
+.promo-card img {
+  width: 70%;
+  max-width: 700px;
+  margin-top: 30px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.promo-card img:hover {
+  transform: scale(1.15);
+}
+
+
+
+/* ABOUT SECTION */
+.about-part {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 8%;
+  gap: 40px;
+}
+
+.about-part-left {
+  width: 50%;
+}
+
+.about-part-left h2 {
+  color: #d71920;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.about-part-left p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.about-part-right img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 15px;
+}
+
+/* CONTACT SECTION */
+.contact-part {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 8%;
+  background-color: #d71920;
+  color: white;
+}
+
+.contact-left,
+.contact-right {
+  width: 50%;
+}
+
+.contact-left h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.contact-left h3 {
+  margin-bottom: 25px;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.contact-info img {
+  width: 25px;
+  height: 25px;
+}
+
+.social-links {
+  display: flex;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.social-links img {
+  width: 30px;
+  cursor: pointer;
+}
+
+/* CONTACT FORM */
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-right input {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.contact-right input:nth-child(3) {
+  height: 100px;
+}
+
+.contact-right button {
+  align-self: flex-start;
+}
+
+#icons {
+    filter: brightness(0) invert(1);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links ul {
+    gap: 15px;
+  }
+
+  .hero-part,
+  .about-part,
+  .contact-part {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left,
+  .about-part-left,
+  .contact-left,
+  .contact-right {
+    width: 100%;
+  }
+
+  .hero-left h1 {
+    font-size: 40px;
+  }
+
+  .hero-right img,
+  .about-part-right img {
+    width: 100%;
+  }
+
+  .menu-section {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .promo-card img {
+    width: 100%;
+  }
+
+  .contact-info,
+  .social-links {
+    justify-content: center;
+  }
+
+  .contact-right button {
+    align-self: center;
+    } 
+        } 
